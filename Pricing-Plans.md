@@ -18,8 +18,14 @@ The development version enables the use of 11 different kinds of data product Pr
 
 ### One-time-payment
 
+One Time Payment Model is a business model that generates revenue through a single payment for perpetual product use or service access. The One Time Fee Revenue Model is a fundamental concept in the world of small businesses and entrepreneurship.
+
 ### Pay-per-use
 
+The Pay As You Go Plan is a flexible alternative to a monthly plan. Instead of paying a recurring monthly charge, you buy credits as needed.
+
 ### Recurring 
+
+In the simplest terms, recurring payments (also known as subscription payments, automatic payments, or recurring billing) take place when customers authorize a merchant to charge them repeatedly for goods or services on a prearranged schedule.
 
 ## Version 3.0 
